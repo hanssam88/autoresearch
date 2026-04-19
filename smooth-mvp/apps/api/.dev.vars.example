@@ -1,0 +1,4 @@
+DEEPGRAM_API_KEY=dg_xxx
+ANTHROPIC_API_KEY=sk-ant-xxx
+APP_SECRET=아무-긴-랜덤-문자열
+ALLOWED_ORIGIN=http://localhost:5173
